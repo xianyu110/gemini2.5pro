@@ -61,7 +61,7 @@
 * 集成多款主流AI模型（ChatGPT4o、Claude 3.5 Sonnet、GPT4.1、DeepSeek R1等）
 
 **使用方式**：
-直接访问 [https://agi.maynor1024.live/list/#/](https://agi.maynor1024.live/list/#/) 即可开始使用
+直接访问 [https://agi2.maynor1024.live/list/#/](https://agi.maynor1024.live/list/#/) 即可开始使用
 
 **特色功能**：
 除 Gemini 2.5 Pro 外，还可同时体验其他顶级AI模型，一站式AI体验平台。
