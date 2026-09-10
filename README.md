@@ -111,7 +111,7 @@
 * 支持自定义集成
 * 成本可控
 
-**服务地址**：[https://apipro.maynor1024.live/](https://apipro.maynor1024.live/)
+**服务地址**：[https://tryallapi.com/](https://tryallapi.com/)
 
 **注意事项**：部分高级功能（如 Artifact）可能在API版本中受限。
 
