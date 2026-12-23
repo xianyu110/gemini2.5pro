@@ -4,6 +4,8 @@
 
 谷歌最新发布的 Gemini 2.5 Pro (I/O edition，代号 0605) 在编程、超长上下文、数学推理、科研论文解析、图像识别等方面表现突出，相比 0325 版本有显著提升，平均响应时间控制在 70 秒以内，是推理与创造力并存的强大 AI 工具。
 
+> 📊 **实测汇总**：TryAllAPI 现有 278 个模型在架，实时价格、分组倍率与模型广场实操截图见 [TryAllAPI 全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
+
 ---
 
 ## **方案对比一览表**
@@ -112,6 +114,8 @@
 * 成本可控
 
 **服务地址**：[https://tryallapi.com/](https://tryallapi.com/)
+
+**模型实测汇总**：[TryAllAPI 全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)（278 个在架模型的实时价格、分组倍率与模型广场实操截图，以官网实时页面为准）
 
 **注意事项**：部分高级功能（如 Artifact）可能在API版本中受限。
 
